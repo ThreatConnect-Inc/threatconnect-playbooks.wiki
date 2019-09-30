@@ -4,7 +4,7 @@ This article describes a work-flow for contributing to this project.
 
 The steps below are a prerequisite for being able to contribute to this project.
 
-1. [Fork](https://help.github.com/articles/fork-a-repo/) the https://github.com/ThreatConnect-Inc/threatconnect-playbooks repo.
+1. [Fork](https://help.github.com/articles/fork-a-repo/) the https://github.com/ThreatConnect-Inc/threatconnect-playbooks repo. (For instructions on how to fork a repo, please visit [https://guides.github.com/activities/forking/](https://guides.github.com/activities/forking/))
 2. [Clone](https://help.github.com/articles/cloning-a-repository/) the fork to your local computer.
 3. Run the following command to setup a remote that points to the upstream repo:
 
